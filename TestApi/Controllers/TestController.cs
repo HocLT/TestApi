@@ -10,7 +10,7 @@ namespace TestApi.Controllers
         [HttpGet]
         public IActionResult Hello()
         {
-            return Ok("Welcome to connect to me.");
+            return Ok("Please contact to me.");
         }
     }
 }
